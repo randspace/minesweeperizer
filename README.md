@@ -24,7 +24,7 @@ make
 Example run command
 
 ```
-./minesweeperizer --file /home/andraantariksa/Projects/minesweeperizer/assets/itstimetostop720p.mp4 --greenscreen 44,255,16 --tolerance 50
+./minesweeperizer --file /home/randspace0/Projects/minesweeperizer/assets/itstimetostop720p.mp4 --greenscreen 44,255,16 --tolerance 50
 ```
 
 The color are using RGB format `red,green,blue`, each field are ranging from 0 to 255.
